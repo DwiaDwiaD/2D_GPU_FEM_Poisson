@@ -1,0 +1,533 @@
+﻿ID,Estimated Speedup [%],Function Name,Demangled Name,Duration [ms],Runtime Improvement [ms],Compute Throughput [%],Memory Throughput [%],# Registers [register/thread],Grid Size,Block Size [block],Result Type
+11,0,assemble_load_precomputed_kernel_26f0b46e_cuda_kernel_forward,assemble_load_precomputed_kernel_26f0b46e_cuda_kernel_forward,6.57,0,16.44,68.19,36,"65536,    1,    1","  256,    1,    1",Kernel: SIMT
+10,0,cupy_copy__float64_float32,cupy_copy__float64_float32,4.36,0,64.13,96.29,20,"524288,    1,    1","  128,    1,    1",Kernel: SIMT
+98,0,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,2.83,0,59.53,40.58,80,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+244,0,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,2.83,0,59.51,40.57,80,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+390,0,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,2.83,0,59.51,40.56,80,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+94,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.02,0,75.71,56.55,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+96,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.02,0,75.71,56.55,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+230,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.02,0,75.71,56.54,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+232,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.02,0,75.7,56.56,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+240,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.02,0,75.72,56.55,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+242,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.02,0,75.7,56.56,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+376,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.02,0,75.71,56.57,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+378,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.02,0,75.71,56.56,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+386,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.02,0,75.71,56.53,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+388,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.02,0,75.71,56.55,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+522,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.02,0,75.72,56.55,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+524,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.02,0,75.7,56.57,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+95,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.01,0,75.85,56.66,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+97,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.01,0,75.84,56.65,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+231,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.01,0,75.84,56.66,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+233,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.01,0,75.84,56.7,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+241,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.01,0,75.84,56.66,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+243,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.01,0,75.84,56.67,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+377,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.01,0,75.85,56.66,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+379,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.01,0,75.83,56.66,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+387,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.01,0,75.87,56.68,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+389,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.01,0,75.83,56.65,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+523,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.01,0,75.85,56.68,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+525,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,2.01,0,75.85,56.66,34,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+234,0,compute_residual_kernel_445c81a4_cuda_kernel_forward,compute_residual_kernel_445c81a4_cuda_kernel_forward,1.89,0,74.28,60.43,32,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+380,0,compute_residual_kernel_445c81a4_cuda_kernel_forward,compute_residual_kernel_445c81a4_cuda_kernel_forward,1.89,0,74.27,60.43,32,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+526,0,compute_residual_kernel_445c81a4_cuda_kernel_forward,compute_residual_kernel_445c81a4_cuda_kernel_forward,1.89,0,74.29,60.44,32,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+229,0,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,1.75,0,72.67,49.94,26,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+375,0,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,1.75,0,72.73,49.98,26,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+521,0,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,1.75,0,72.69,49.96,26,"65569,    1,    1","  256,    1,    1",Kernel: SIMT
+91,6.56,cupy_scan_naive,cupy_scan_naive,1.15,0.08,63.58,63.58,16,"32785,    1,    1","  512,    1,    1",Kernel: SIMT
+85,7.12,cupy_scan_naive,cupy_scan_naive,1.14,0.08,63.51,63.51,16,"32785,    1,    1","  512,    1,    1",Kernel: SIMT
+14,0,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,1.09,0,32.64,96.22,16,"131009,    1,    1","  128,    1,    1",Kernel: SIMT
+15,0,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,1.09,0,32.63,96.19,16,"131009,    1,    1","  128,    1,    1",Kernel: SIMT
+16,0,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,1.09,0,32.64,96.19,16,"131009,    1,    1","  128,    1,    1",Kernel: SIMT
+17,0,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,1.09,0,32.64,96.19,16,"131009,    1,    1","  128,    1,    1",Kernel: SIMT
+18,0,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,1.09,0,32.66,96.21,16,"131009,    1,    1","  128,    1,    1",Kernel: SIMT
+19,0,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,1.09,0,32.64,96.19,16,"131009,    1,    1","  128,    1,    1",Kernel: SIMT
+21,0,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,1.09,0,22.11,96.22,22,"131009,    1,    1","  128,    1,    1",Kernel: SIMT
+93,0,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,1.09,0,22.12,96.21,22,"131137,    1,    1","  128,    1,    1",Kernel: SIMT
+12,0,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0.77,0,42.92,91.28,16,"131009,    1,    1","  128,    1,    1",Kernel: SIMT
+13,0,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0.77,0,46.36,91.03,16,"131009,    1,    1","  128,    1,    1",Kernel: SIMT
+22,0,cupy_copy__float32_float32,cupy_copy__float32_float32,0.76,0,42.3,91.51,16,"131009,    1,    1","  128,    1,    1",Kernel: SIMT
+20,0,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0.75,0,27.13,93.47,18,"131009,    1,    1","  128,    1,    1",Kernel: SIMT
+235,0,cupy_multiply__float32_float32_float32,cupy_multiply__float32_float32_float32,0.75,0,32.18,93.23,22,"131137,    1,    1","  128,    1,    1",Kernel: SIMT
+381,0,cupy_multiply__float32_float32_float32,cupy_multiply__float32_float32_float32,0.75,0,32.19,93.17,22,"131137,    1,    1","  128,    1,    1",Kernel: SIMT
+527,0,cupy_multiply__float32_float32_float32,cupy_multiply__float32_float32_float32,0.75,0,32.18,93.18,22,"131137,    1,    1","  128,    1,    1",Kernel: SIMT
+104,0,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.72,0,59,40.2,80," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+250,0,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.72,0,59.01,40.21,80," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+396,0,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.71,0,59.06,40.24,80," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+100,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.04,56.05,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+101,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.11,56.06,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+102,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,74.99,56.07,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+103,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.08,56.1,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+225,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.04,56.03,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+226,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.07,56.11,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+227,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75,56.08,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+228,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.09,56.03,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+246,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.05,56.08,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+247,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.03,56.06,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+248,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.02,56.04,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+249,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.01,56.19,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+371,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.01,56.06,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+372,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.01,56.05,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+373,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.05,56.08,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+374,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.06,56.06,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+392,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.02,56.04,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+393,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.09,56.09,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+394,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.01,56.02,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+395,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.09,56.1,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+517,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.01,56.07,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+518,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.04,56.11,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+519,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75,56.1,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+520,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.51,0,75.09,56.06,34,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+92,0,cupy_scatter_update_mask,cupy_scatter_update_mask,0.48,0,56.36,46,22,"131137,    1,    1","  128,    1,    1",Kernel: SIMT
+86,0,cupy_getitem_mask,cupy_getitem_mask,0.46,0,57.47,47.88,24,"131137,    1,    1","  128,    1,    1",Kernel: SIMT
+224,0,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0.44,0,72.62,49.63,26,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+370,0,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0.44,0,72.73,49.65,26,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+516,0,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0.44,0,72.72,49.64,26,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+528,0,DeviceReduceKernel,..DeviceReduceKernel..,0.37,0,3.78,96.96,40,"  480,    1,    1","  256,    1,    1",Kernel: SIMT
+236,0,DeviceReduceKernel,..DeviceReduceKernel..,0.36,0,3.78,97.01,40,"  480,    1,    1","  256,    1,    1",Kernel: SIMT
+382,0,DeviceReduceKernel,..DeviceReduceKernel..,0.36,0,3.76,96.95,40,"  480,    1,    1","  256,    1,    1",Kernel: SIMT
+81,0,cupy_bsum_shfl,cupy_bsum_shfl,0.33,0,63.85,63.85,17,"32785,    1,    1","  256,    1,    1",Kernel: SIMT
+87,0,cupy_bsum_shfl,cupy_bsum_shfl,0.33,0,63.91,63.91,17,"32785,    1,    1","  256,    1,    1",Kernel: SIMT
+110,0,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.19,0,57.49,39.14,80," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+256,0,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.19,0,57.49,39.13,80," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+402,0,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.19,0,57.53,39.17,80," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+106,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.76,55.3,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+107,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.76,55.25,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+108,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.69,55.17,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+109,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.71,55.29,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+220,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.74,55.26,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+221,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.78,55.3,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+222,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.64,55.25,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+223,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.74,55.34,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+252,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.66,55.25,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+253,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.84,55.21,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+254,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.68,55.41,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+255,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.67,55.2,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+366,21.76,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0.03,73.72,55.27,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+367,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.76,55.45,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+368,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.73,55.23,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+369,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.59,55.35,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+398,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.73,55.23,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+399,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.88,55.24,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+400,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.65,55.24,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+401,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.85,55.38,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+512,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.76,55.24,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+513,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.85,55.26,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+514,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.59,55.33,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+515,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.13,0,73.78,55.27,34," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+219,0,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0.11,0,71.32,47.6,26," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+365,0,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0.11,0,71.43,47.54,26," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+511,0,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0.11,0,71.25,47.64,26," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+99,0,memtile_value_kernel,..memtile_value_kernel..,0.09,0,24.72,95.95,16,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+245,0,memtile_value_kernel,..memtile_value_kernel..,0.09,0,24.8,96.33,16,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+391,0,memtile_value_kernel,..memtile_value_kernel..,0.09,0,24.83,96.31,16,"16401,    1,    1","  256,    1,    1",Kernel: SIMT
+116,0,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.05,0,52.05,35.32,80,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+262,0,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.05,0,51.78,35.14,80,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+408,0,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.05,0,51.94,35.24,80,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+112,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.66,52.34,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+113,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.27,51.8,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+114,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.2,52.06,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+115,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.63,51.91,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+215,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.44,52.39,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+216,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,67.95,51.89,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+217,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.38,52.12,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+218,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.66,52.43,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+258,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.53,52.27,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+259,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.29,52.15,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+260,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.29,52.13,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+261,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.17,51.84,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+361,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.27,52.15,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+362,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.61,52.33,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+363,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.15,51.96,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+364,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.22,51.86,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+404,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.84,52.15,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+405,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.66,52.03,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+406,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.58,52.15,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+407,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.49,52.03,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+507,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.44,51.89,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+508,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.56,52.05,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+509,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.62,52.57,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+510,0,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.04,0,68.44,52,34," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+214,0,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0.03,0,67.07,41.9,26," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+360,0,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0.03,0,66.36,42.3,26," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+506,0,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0.03,0,66.44,41.64,26," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+105,0,memtile_value_kernel,..memtile_value_kernel..,0.02,0,25.35,88.86,16," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+122,50,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.02,0.01,37.65,25.26,80,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+251,0,memtile_value_kernel,..memtile_value_kernel..,0.02,0,26.16,90.75,16," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+268,50,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.02,0.01,37.6,25.23,80,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+397,0,memtile_value_kernel,..memtile_value_kernel..,0.02,0,25.61,90.48,16," 4105,    1,    1","  256,    1,    1",Kernel: SIMT
+414,50,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.02,0.01,38.19,25.63,80,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+39,12.26,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0.01,0,1.58,17.32,18,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+40,11.62,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0.01,0,1.82,17.21,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+43,11.85,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0.01,0,1.86,16.41,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+44,12.85,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0.01,0,1.86,19.27,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+48,12.51,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0.01,0,1.56,17.58,18,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+49,12.22,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0.01,0,1.86,16.03,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+52,11.98,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0.01,0,1.85,17.52,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+53,12.29,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0.01,0,1.82,19.11,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+84,50,cupy_scan_naive,cupy_scan_naive,0.01,0,29.63,29.63,16,"   65,    1,    1","  512,    1,    1",Kernel: SIMT
+90,50,cupy_scan_naive,cupy_scan_naive,0.01,0,29.13,29.13,16,"   65,    1,    1","  512,    1,    1",Kernel: SIMT
+111,5.19,memtile_value_kernel,..memtile_value_kernel..,0.01,0,31.22,61.18,16," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+118,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,54.9,35.09,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+119,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.13,34.17,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+120,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.98,34.35,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+121,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,55.06,35.26,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+124,10.86,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.47,17.18,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+125,12.37,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.78,17.37,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+126,10.64,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,29.99,17.66,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+127,13.18,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,31.21,18.08,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+128,11.76,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0,17.85,11.8,80,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+134,68.75,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0.01,5,4.91,80,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+140,87.5,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0.01,1.39,4.04,80,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+146,93.75,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0.01,0.51,2.95,80,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+152,93.75,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0.01,0.16,2.72,80,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+204,5.97,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0.01,0,30.67,13.46,26,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+205,12.95,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.19,18.49,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+206,10.81,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,31.54,19.1,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+207,12.47,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,29.94,17.29,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+208,10.83,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.05,17.44,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+209,33.33,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0.01,0,52.01,28.63,26,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+210,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.83,35.82,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+211,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.75,35.72,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+212,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.33,34.11,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+213,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.84,34.45,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+257,6.49,memtile_value_kernel,..memtile_value_kernel..,0.01,0,31.06,67.19,16," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+264,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.71,33.79,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+265,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.01,34.45,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+266,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,54.47,35.95,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+267,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,54.32,35.87,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+270,9.6,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.22,17.85,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+271,10.27,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.93,18.91,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+272,13.46,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,31.11,16.86,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+273,11.15,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.89,18.93,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+274,11.78,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0,17.74,12.24,80,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+280,68.75,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0.01,4.94,4.62,80,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+286,87.5,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0.01,1.4,3.12,80,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+292,93.75,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0.01,0.5,3.11,80,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+298,93.75,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0.01,0.17,3.43,80,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+350,6.92,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0.01,0,30.43,13.74,26,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+351,11.4,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.39,18.05,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+352,11.35,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.19,17.69,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+353,10.95,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.33,17.92,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+354,10.11,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,29.59,19.45,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+355,33.33,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0.01,0,51.81,28.1,26,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+356,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.32,34.78,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+357,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.24,34.93,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+358,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,54.06,35.1,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+359,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.66,35.21,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+403,0,memtile_value_kernel,..memtile_value_kernel..,0.01,0,31.08,66.75,16," 1029,    1,    1","  256,    1,    1",Kernel: SIMT
+410,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,52.86,34.31,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+411,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.29,34.72,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+412,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.8,35.98,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+413,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,54.12,34.47,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+416,11.94,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.05,19.65,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+417,11.17,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.54,17.84,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+418,10.76,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.32,17.62,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+419,12.11,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,31.11,18.11,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+420,11.41,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0,17.6,11.64,80,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+426,68.75,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0.01,4.99,5.03,80,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+432,87.5,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0.01,1.4,3.62,80,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+438,93.75,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0.01,0.5,3.85,80,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+444,93.75,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,restrict_fused_kernel_0fd9b314_cuda_kernel_forward,0.01,0.01,0.17,3.39,80,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+497,11.68,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,31.41,18,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+498,10.96,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.35,18.47,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+499,12.13,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,31.03,18.42,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+500,10.46,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,30.09,17.62,34,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+501,33.33,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0.01,0,51.34,27.66,26,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+502,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.3,35.93,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+503,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.82,35.78,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+504,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.54,35.16,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+505,33.33,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0.01,0,53.39,35.72,34,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+0,7.8,cupy_arange__int_int_int64,cupy_arange__int_int_int64,0,0,3.94,4.29,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+1,8.12,cupy_arange__int_int_int64,cupy_arange__int_int_int64,0,0,3.84,4.37,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+2,9.84,cupy_multiply__int64_float_float64,cupy_multiply__int64_float_float64,0,0,6.69,7.12,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+3,93.75,cupy_add__float_float64_float64,cupy_add__float_float64_float64,0,0,0.03,0.9,20,"    1,    1,    1","    2,    1,    1",Kernel: SIMT
+4,93.75,cupy_multiply__float64_float_float64,cupy_multiply__float64_float_float64,0,0,0.03,0.9,20,"    1,    1,    1","    2,    1,    1",Kernel: SIMT
+5,11.64,cupy_add__float64_float64_float64,cupy_add__float64_float64_float64,0,0,6.68,7.57,16,"   64,    1,    1","  128,    1,    1",Kernel: SIMT
+6,8.61,cupy_multiply__int64_float_float64,cupy_multiply__int64_float_float64,0,0,6.93,7.62,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+7,93.75,cupy_add__float_float64_float64,cupy_add__float_float64_float64,0,0,0.03,0.93,20,"    1,    1,    1","    2,    1,    1",Kernel: SIMT
+8,93.75,cupy_multiply__float64_float_float64,cupy_multiply__float64_float_float64,0,0,0.03,0.88,20,"    1,    1,    1","    2,    1,    1",Kernel: SIMT
+9,9.31,cupy_add__float64_float64_float64,cupy_add__float64_float64_float64,0,0,6.43,7.88,16,"   64,    1,    1","  128,    1,    1",Kernel: SIMT
+23,8.37,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,2.89,3.62,18,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+24,6.75,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0,0,3.27,3.64,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+25,7.95,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,2.91,3.99,18,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+26,9.33,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,3.11,7.26,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+27,7.02,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0,0,3.4,3.96,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+28,6.54,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0,0,3.16,7.49,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+29,8.02,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,2.88,6.38,18,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+30,9.19,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,3.29,7.43,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+31,6.75,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,2.85,3.77,18,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+32,7,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0,0,3.41,3.59,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+33,8.94,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,2.84,6.12,18,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+34,7.93,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,3.18,8.63,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+35,6.39,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0,0,3.35,4.64,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+36,7.24,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0,0,3.23,8.59,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+37,8.36,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,2.9,6.28,18,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+38,6.18,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,3.16,8.24,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+41,8.98,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,2.89,5.93,18,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+42,9.08,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,3.31,8.09,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+45,8.52,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,2.69,4.46,18,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+46,6.12,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,3.09,7.56,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+47,6.07,cupy_copy__float32_float32,cupy_copy__float32_float32,0,0,2.17,46.09,18,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+50,9.31,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,2.87,4.3,18,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+51,7.42,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,3.28,6.94,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+54,8.61,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,2.78,5.05,18,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+55,7.56,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,3.32,7.51,22,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+56,5.97,cupy_copy__float32_float32,cupy_copy__float32_float32,0,0,2.2,43.28,18,"   32,    1,    1","  128,    1,    1",Kernel: SIMT
+57,96.88,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,0.02,0.71,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+58,96.88,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0,0,0.02,0.74,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+59,96.88,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,0.02,0.78,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+60,96.88,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,0.02,0.81,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+61,96.88,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,0.02,0.73,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+62,96.88,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,0.02,0.76,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+63,96.88,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,0.02,0.9,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+64,96.88,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0,0,0.02,0.76,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+65,96.88,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,0.02,0.81,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+66,96.88,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,0.02,0.8,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+67,96.88,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,0.02,0.78,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+68,96.88,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,0.02,0.85,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+69,96.88,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,0.02,0.69,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+70,96.88,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0,0,0.02,0.76,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+71,96.88,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,0.02,0.79,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+72,96.88,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,0.02,0.8,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+73,96.88,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,0.02,0.73,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+74,96.88,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,0.02,0.79,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+75,96.88,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,0.02,0.68,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+76,96.88,cupy_add__float32_float32_float32,cupy_add__float32_float32_float32,0,0,0.02,1.07,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+77,96.88,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,0.02,0.8,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+78,96.88,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,0.02,0.84,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+79,96.88,cupy_multiply__float_float32_float32,cupy_multiply__float_float32_float32,0,0,0.02,0.71,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+80,96.88,cupy_subtract__float32_float32_float32,cupy_subtract__float32_float32_float32,0,0,0.02,0.84,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+82,5.95,cupy_bsum_shfl,cupy_bsum_shfl,0,0,13.37,20.86,17,"   65,    1,    1","  256,    1,    1",Kernel: SIMT
+83,93.75,cupy_scan_naive,cupy_scan_naive,0,0,0.82,1.06,16,"    1,    1,    1","  512,    1,    1",Kernel: SIMT
+88,8.91,cupy_bsum_shfl,cupy_bsum_shfl,0,0,13.43,18.99,17,"   65,    1,    1","  256,    1,    1",Kernel: SIMT
+89,93.75,cupy_scan_naive,cupy_scan_naive,0,0,0.82,1,16,"    1,    1,    1","  512,    1,    1",Kernel: SIMT
+117,33.33,memtile_value_kernel,..memtile_value_kernel..,0,0,15.38,22.83,16,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+123,6.64,memtile_value_kernel,..memtile_value_kernel..,0,0,6.33,5.85,16,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+129,6.46,memtile_value_kernel,..memtile_value_kernel..,0,0,1.85,2.29,16,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+130,6.56,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.03,6.64,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+131,7.43,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.15,6.32,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+132,6.72,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.14,6.76,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+133,7.53,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.17,6.5,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+135,68.75,memtile_value_kernel,..memtile_value_kernel..,0,0,0.53,2.14,16,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+136,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.82,3.69,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+137,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.83,3.78,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+138,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.82,4.15,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+139,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.8,4.95,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+141,87.5,memtile_value_kernel,..memtile_value_kernel..,0,0,0.19,0.91,16,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+142,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.84,2.6,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+143,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.84,2.54,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+144,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.83,2.79,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+145,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.85,2.8,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+147,93.75,memtile_value_kernel,..memtile_value_kernel..,0,0,0.08,1.39,16,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+148,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+149,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,1.9,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+150,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2.06,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+151,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,1.93,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+153,93.75,memtile_value_kernel,..memtile_value_kernel..,0,0,0.07,0.78,16,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+154,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.11,1.98,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+155,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.11,1.92,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+156,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.98,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+157,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.98,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+158,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2.18,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+159,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.97,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+160,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+161,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+162,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.94,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+163,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.93,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+164,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.91,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+165,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.84,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+166,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.88,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+167,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2.05,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+168,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.77,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+169,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.98,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+170,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.11,1.84,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+171,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.11,2.03,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+172,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.97,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+173,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.94,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+174,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.92,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+175,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+176,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.93,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+177,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+178,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+179,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.95,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+180,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.85,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+181,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.94,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+182,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2.04,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+183,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.77,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+184,93.75,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0,0,0.26,1.72,26,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+185,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2.16,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+186,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,1.92,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+187,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,1.94,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+188,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2.05,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+189,87.5,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0,0,0.8,1.94,26,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+190,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.84,2.49,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+191,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.85,2.81,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+192,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.85,2.79,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+193,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.83,2.31,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+194,68.75,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0,0,2.83,2.58,26,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+195,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.82,4.79,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+196,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.77,4.42,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+197,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.78,4.96,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+198,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.8,4.85,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+199,9.17,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0,0,9.61,4.35,26,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+200,7.34,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.21,6.42,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+201,6.73,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.04,6.97,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+202,7.08,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.2,6.79,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+203,7.24,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.13,6.67,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+237,93.75,DeviceReduceSingleTileKernel,..DeviceReduceSingleTileKernel..,0,0,0.26,4.55,39,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+238,96.88,cupy_sqrt__float32_float32,cupy_sqrt__float32_float32,0,0,0.02,0.83,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+239,96.88,cupy_less__float32_float_bool,cupy_less__float32_float_bool,0,0,0.02,0.71,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+263,33.33,memtile_value_kernel,..memtile_value_kernel..,0,0,15.25,23.71,16,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+269,7.68,memtile_value_kernel,..memtile_value_kernel..,0,0,6.35,6.7,16,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+275,6.52,memtile_value_kernel,..memtile_value_kernel..,0,0,1.81,2.6,16,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+276,6.58,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.26,7.36,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+277,6.9,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.15,6.46,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+278,7,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,9.94,7.43,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+279,7.11,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10,6.68,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+281,68.75,memtile_value_kernel,..memtile_value_kernel..,0,0,0.53,1.36,16,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+282,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.82,5.02,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+283,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.81,3.67,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+284,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.79,4.15,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+285,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.81,3.49,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+287,87.5,memtile_value_kernel,..memtile_value_kernel..,0,0,0.19,1.79,16,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+288,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.85,2.42,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+289,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.83,2.55,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+290,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.85,2.65,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+291,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.83,2.61,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+293,93.75,memtile_value_kernel,..memtile_value_kernel..,0,0,0.08,1.44,16,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+294,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2.08,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+295,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.27,2.12,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+296,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2.11,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+297,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2.04,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+299,93.75,memtile_value_kernel,..memtile_value_kernel..,0,0,0.07,1.5,16,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+300,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.85,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+301,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2.01,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+302,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.96,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+303,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.98,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+304,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.95,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+305,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.11,1.94,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+306,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.11,1.91,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+307,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.98,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+308,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.98,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+309,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.93,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+310,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.96,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+311,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.98,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+312,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.95,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+313,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.95,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+314,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.86,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+315,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+316,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.95,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+317,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.89,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+318,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2.05,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+319,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2.04,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+320,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.98,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+321,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.11,2.01,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+322,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.91,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+323,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.94,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+324,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.11,1.89,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+325,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.96,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+326,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.84,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+327,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.88,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+328,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.92,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+329,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.8,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+330,93.75,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0,0,0.26,2.22,26,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+331,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.27,2.08,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+332,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2.1,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+333,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.27,2.1,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+334,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,1.98,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+335,87.5,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0,0,0.8,2.25,26,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+336,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.85,2.7,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+337,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.85,2.46,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+338,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.85,2.52,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+339,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.83,2.79,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+340,68.75,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0,0,2.78,3.36,26,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+341,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.83,5,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+342,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.81,4.99,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+343,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.81,3.83,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+344,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.81,4.3,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+345,9.48,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0,0,9.52,5.18,26,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+346,6.96,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,9.98,6.34,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+347,7.58,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.03,6.1,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+348,7.11,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.12,6.33,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+349,7.16,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.11,6.53,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+383,93.75,DeviceReduceSingleTileKernel,..DeviceReduceSingleTileKernel..,0,0,0.26,3.86,39,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+384,96.88,cupy_sqrt__float32_float32,cupy_sqrt__float32_float32,0,0,0.02,1.15,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+385,96.88,cupy_less__float32_float_bool,cupy_less__float32_float_bool,0,0,0.02,0.73,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+409,33.33,memtile_value_kernel,..memtile_value_kernel..,0,0,15.32,27.25,16,"  259,    1,    1","  256,    1,    1",Kernel: SIMT
+415,7.46,memtile_value_kernel,..memtile_value_kernel..,0,0,6.29,6.75,16,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+421,6.58,memtile_value_kernel,..memtile_value_kernel..,0,0,1.82,2.62,16,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+422,6.18,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,9.98,6.96,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+423,7.36,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.17,7.21,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+424,6.9,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,9.9,6.29,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+425,7.3,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.11,6.79,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+427,68.75,memtile_value_kernel,..memtile_value_kernel..,0,0,0.48,2.45,16,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+428,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.8,3.54,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+429,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.82,4.93,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+430,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.74,4.74,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+431,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.84,3.89,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+433,87.5,memtile_value_kernel,..memtile_value_kernel..,0,0,0.19,1.76,16,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+434,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.85,2.82,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+435,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.86,2.87,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+436,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.85,2.3,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+437,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.84,2.21,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+439,93.75,memtile_value_kernel,..memtile_value_kernel..,0,0,0.08,0.94,16,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+440,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2.39,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+441,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2.12,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+442,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2.12,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+443,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2.08,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+445,93.75,memtile_value_kernel,..memtile_value_kernel..,0,0,0.07,1.6,16,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+446,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.96,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+447,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.9,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+448,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2.07,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+449,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+450,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.96,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+451,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.94,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+452,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.99,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+453,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.94,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+454,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2.02,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+455,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.11,1.91,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+456,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.94,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+457,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.96,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+458,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.95,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+459,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.98,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+460,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.95,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+461,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.96,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+462,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.91,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+463,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.98,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+464,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.98,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+465,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2.02,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+466,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,2,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+467,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.92,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+468,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.98,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+469,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.94,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+470,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.96,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+471,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.11,1.95,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+472,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.91,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+473,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.8,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+474,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.78,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+475,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.12,1.99,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+476,93.75,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0,0,0.26,2.19,26,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+477,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2.16,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+478,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2.11,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+479,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+480,93.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.28,2.04,34,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+481,87.5,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0,0,0.81,2.02,26,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+482,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.84,2.83,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+483,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.85,3.25,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+484,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.84,2.83,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+485,87.5,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,0.85,2.8,34,"    2,    1,    1","  256,    1,    1",Kernel: SIMT
+486,68.75,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0,0,2.76,3.34,26,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+487,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.82,3.92,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+488,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.8,5.05,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+489,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.79,4.85,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+490,68.75,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,2.84,4.94,34,"    5,    1,    1","  256,    1,    1",Kernel: SIMT
+491,9.27,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0,0,8.79,4.63,26,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+492,6.64,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.09,6.6,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+493,8.07,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,9.97,6.72,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+494,6.93,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.12,6.93,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+495,6.98,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,jacobi_stencil_kernel_151726ce_cuda_kernel_forward,0,0,10.12,7.06,34,"   17,    1,    1","  256,    1,    1",Kernel: SIMT
+496,7.81,prolong_add_kernel_531220ea_cuda_kernel_forward,prolong_add_kernel_531220ea_cuda_kernel_forward,0,0,30.64,12.34,26,"   66,    1,    1","  256,    1,    1",Kernel: SIMT
+529,93.75,DeviceReduceSingleTileKernel,..DeviceReduceSingleTileKernel..,0,0,0.25,3.95,39,"    1,    1,    1","  256,    1,    1",Kernel: SIMT
+530,96.88,cupy_sqrt__float32_float32,cupy_sqrt__float32_float32,0,0,0.02,0.75,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT
+531,96.88,cupy_less__float32_float_bool,cupy_less__float32_float_bool,0,0,0.02,0.76,16,"    1,    1,    1","    1,    1,    1",Kernel: SIMT

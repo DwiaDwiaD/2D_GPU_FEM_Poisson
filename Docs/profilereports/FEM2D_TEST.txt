@@ -1,0 +1,1365 @@
+Mesh resolution 4*4
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001002
+tdirich     0.000999
+tsolve      0.000000
+ttot        0.002001
+
+Module kernels ac41e78 load on device 'cuda:0' took 13.34 ms  (cached)
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 0, residual: 2.384185791015625e-07
+
+Mesh resolution 4*4
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.150197
+tdirich     0.000000
+tsolve      0.036526
+ttot        0.186723
+
+
+
+timeVals_a/timeVals_m[ttot]:  0.01071796247478685 
+
+
+max(abs(Ugrid_assembled-Ugrid_matFree)) : 6.510538019810497e-08
+||U_assembled - U_matFree|| =  1.3050786490103305e-07
+percentageErr =  2.923698495269046e-08
+Mesh resolution 128*128
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.305544
+tdirich     0.000000
+tsolve      0.075029
+ttot        0.380573
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 5, residual: 0.0007389027741737664
+
+Mesh resolution 128*128
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.005001
+tdirich     0.000000
+tsolve      0.030998
+ttot        0.036000
+
+
+
+timeVals_a/timeVals_m[ttot]:  10.5715342070241 
+
+
+max(abs(Ugrid_assembled-Ugrid_matFree)) : 0.0020693217617351323
+||U_assembled - U_matFree|| =  0.08660397218265524
+percentageErr =  0.0007889960799587505
+Mesh resolution 256*256
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      1.247022
+tdirich     0.001005
+tsolve      0.282500
+ttot        1.530528
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 6, residual: 0.000601661391556263
+
+Mesh resolution 256*256
+process        time
+tsetup      0.000998
+tneuman     0.000000
+tassem      0.004000
+tdirich     0.000000
+tsolve      0.035156
+ttot        0.040154
+
+
+
+timeVals_a/timeVals_m[ttot]:  38.116460435553336 
+
+
+max(abs(Ugrid_assembled-Ugrid_matFree)) : 0.0022651677520555413
+||U_assembled - U_matFree|| =  0.17212265308892344
+percentageErr =  0.0007951246089568226
+Mesh resolution 512*512
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      4.802322
+tdirich     0.005001
+tsolve      2.650016
+ttot        7.457339
+
+
+ convert time : 0.001002
+
+
+ dirichl time : 0.000997
+
+
+Number of cycles: 7, residual: 0.000529597862623632
+
+Mesh resolution 512*512
+process        time
+tsetup      0.000997
+tneuman     0.000000
+tassem      0.009008
+tdirich     0.002000
+tsolve      0.093508
+ttot        0.105512
+
+
+
+timeVals_a/timeVals_m[ttot]:  70.677540707638 
+
+
+max(abs(Ugrid_assembled-Ugrid_matFree)) : 0.002614944802465269
+||U_assembled - U_matFree|| =  0.36005780841475576
+percentageErr =  0.0008406468147778482
+Mesh resolution 1024*1024
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      19.430758
+tdirich     0.021039
+tsolve      20.671957
+ttot        40.123754
+
+
+ convert time : 0.010002
+
+
+ dirichl time : 0.002998
+
+
+Number of cycles: 7, residual: 0.0009822143474593759
+
+Mesh resolution 1024*1024
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.026507
+tdirich     0.013000
+tsolve      0.236073
+ttot        0.275580
+
+
+
+timeVals_a/timeVals_m[ttot]:  145.5973936731369 
+
+
+max(abs(Ugrid_assembled-Ugrid_matFree)) : 0.0061256760361512175
+||U_assembled - U_matFree|| =  1.4800624330445604
+percentageErr =  0.0017426975323224997
+Mesh resolution 2048*2048
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      76.933714
+tdirich     0.077532
+tsolve      158.600170
+ttot        235.611416
+
+
+ convert time : 0.030998
+
+
+ dirichl time : 0.009001
+
+
+Number of cycles: 8, residual: 0.0008774111047387123
+
+Mesh resolution 2048*2048
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.098067
+tdirich     0.040000
+tsolve      0.327075
+ttot        0.465142
+
+
+
+timeVals_a/timeVals_m[ttot]:  506.5362614125034 
+
+
+max(abs(Ugrid_assembled-Ugrid_matFree)) : 0.006388305498222779
+||U_assembled - U_matFree|| =  2.048137577542571
+percentageErr =  0.0012143482859780924
+Mesh resolution 4096*4096
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      308.597162
+tdirich     0.604767
+tsolve      1177.021084
+ttot        1486.223012
+
+
+ convert time : 0.120516
+
+
+ dirichl time : 0.034508
+
+
+Number of cycles: 9, residual: 0.0008639809675514698
+
+Mesh resolution 4096*4096
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.345063
+tdirich     0.155025
+tsolve      0.589075
+ttot        1.089163
+
+
+
+timeVals_a/timeVals_m[ttot]:  1364.5556926904733 
+
+
+max(abs(Ugrid_assembled-Ugrid_matFree)) : 0.005304039946010475
+||U_assembled - U_matFree|| =  11.868308645012554
+percentageErr =  0.003539439859248792
+[0.01071796247478685, 10.5715342070241, 38.116460435553336, 70.677540707638, 145.5973936731369, 506.5362614125034, 1364.5556926904733]
+PS C:\Users\mohit\Desktop\Prog_all\pyth__prog\IDC606\2dFEM_final_Mohit> 
+
+
+-------------------------------------
+-------------------------------------
+-------------------------------------
+
+Assembled+Jacobi(CPU)
+Mesh resolution 1*1
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.000000
+tdirich     0.000000
+tsolve      0.000999
+ttot        0.000999
+
+Mesh resolution 2*2
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.000000
+tdirich     0.001001
+tsolve      0.000000
+ttot        0.001001
+
+Mesh resolution 4*4
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001001
+tdirich     0.000000
+tsolve      0.000000
+ttot        0.001001
+
+Mesh resolution 8*8
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002001
+tdirich     0.000000
+tsolve      0.000998
+ttot        0.002999
+
+Mesh resolution 16*16
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.006008
+tdirich     0.000000
+tsolve      0.000993
+ttot        0.007001
+
+Mesh resolution 32*32
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.020999
+tdirich     0.000000
+tsolve      0.002000
+ttot        0.022999
+
+Mesh resolution 64*64
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.080537
+tdirich     0.000000
+tsolve      0.004000
+ttot        0.084537
+
+Mesh resolution 128*128
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.322585
+tdirich     0.000000
+tsolve      0.072590
+ttot        0.395175
+
+Mesh resolution 256*256
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      1.264054
+tdirich     0.001004
+tsolve      0.285130
+ttot        1.550187
+
+Mesh resolution 512*512
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      4.961680
+tdirich     0.005009
+tsolve      2.558594
+ttot        7.525283
+
+Mesh resolution 1024*1024
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      20.164204
+tdirich     0.020000
+tsolve      21.001500
+ttot        41.185703
+
+
+after this the total times for 2048 ~240s, 4096 ~ 1500 (didn't run for 8192, estimate that please
+
+
+
+
+
+Assembled+Jacobi(GPU(cupy))
+Mesh resolution 1*1
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      8.293478
+tdirich     0.001001
+tsolve      0.000000
+ttot        8.294479
+
+Mesh resolution 2*2
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.034327
+tdirich     0.000000
+tsolve      0.001000
+ttot        0.035327
+
+Mesh resolution 4*4
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      3.722956
+tdirich     0.000000
+tsolve      0.029510
+ttot        3.752466
+
+Mesh resolution 8*8
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      3.769203
+tdirich     0.000000
+tsolve      0.007000
+ttot        3.776203
+
+Mesh resolution 16*16
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.037511
+tdirich     0.001001
+tsolve      0.015998
+ttot        0.054510
+
+Mesh resolution 32*32
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.011240
+tdirich     0.000000
+tsolve      0.034002
+ttot        0.045242
+
+Mesh resolution 64*64
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.021510
+tdirich     0.000000
+tsolve      0.074002
+ttot        0.095512
+
+Mesh resolution 128*128
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.062530
+tdirich     0.000000
+tsolve      0.078335
+ttot        0.140866
+
+Mesh resolution 256*256
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.024000
+tdirich     0.001000
+tsolve      0.157733
+ttot        0.182733
+
+Mesh resolution 512*512
+process        time
+tsetup      0.001001
+tneuman     0.000000
+tassem      0.071002
+tdirich     0.004002
+tsolve      0.497226
+ttot        0.573232
+
+Mesh resolution 1024*1024
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.273299
+tdirich     0.021008
+tsolve      2.940992
+ttot        3.235299
+
+others were taking too long for me
+
+MatrixFree+Jacobi(GPU(cupy))
+
+ convert time : 0.000999
+
+
+ dirichl time : 0.000000
+
+c:\Users\mohit\Desktop\Prog_all\pyth__prog\IDC606\2dFEM_final_Mohit\solver_matFree.py:399: RuntimeWarning: invalid value encountered in scalar divide
+  alpha = rz_old / (p @ Ap)
+Mesh resolution 1*1
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.003001
+tdirich     0.000999
+tsolve      1.274394
+ttot        1.278394
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+c:\Users\mohit\Desktop\Prog_all\pyth__prog\IDC606\2dFEM_final_Mohit\solver_matFree.py:399: RuntimeWarning: invalid value encountered in scalar divide
+  alpha = rz_old / (p @ Ap)
+Mesh resolution 2*2
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002477
+tdirich     0.000000
+tsolve      0.159520
+ttot        0.161997
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+Mesh resolution 4*4
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001983
+tdirich     0.000000
+tsolve      0.234113
+ttot        0.236096
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+Mesh resolution 8*8
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002000
+tdirich     0.000000
+tsolve      0.159107
+ttot        0.161107
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+Mesh resolution 16*16
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002000
+tdirich     0.000000
+tsolve      0.161062
+ttot        0.163062
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+Mesh resolution 32*32
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001995
+tdirich     0.000000
+tsolve      0.164541
+ttot        0.166537
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000999
+
+Mesh resolution 64*64
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.000984
+tdirich     0.000999
+tsolve      0.164124
+ttot        0.166107
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+Mesh resolution 128*128
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.000993
+tdirich     0.000000
+tsolve      0.308825
+ttot        0.309819
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+Mesh resolution 256*256
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001000
+tdirich     0.000000
+tsolve      0.444424
+ttot        0.445424
+
+
+ convert time : 0.002000
+
+
+ dirichl time : 0.001000
+
+Mesh resolution 512*512
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002000
+tdirich     0.003000
+tsolve      3.965121
+ttot        3.970120
+
+
+ convert time : 0.007004
+
+
+ dirichl time : 0.003000
+
+Mesh resolution 1024*1024
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.005000
+tdirich     0.010004
+tsolve      30.209797
+ttot        30.224801
+
+
+ convert time : 0.031523
+
+
+ dirichl time : 0.009005
+
+MatrixFree+StencilGridSplit(GPU(cupy))
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+GPU(warp)
+WARP not valid for the chosen method, running CUPY
+Mesh resolution 1*1
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002894
+tdirich     0.000000
+tsolve      0.363650
+ttot        0.366544
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+GPU(warp)
+WARP not valid for the chosen method, running CUPY
+Mesh resolution 2*2
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001009
+tdirich     0.000000
+tsolve      0.012712
+ttot        0.013721
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+GPU(warp)
+WARP not valid for the chosen method, running CUPY
+Mesh resolution 4*4
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001001
+tdirich     0.000000
+tsolve      0.078564
+ttot        0.079565
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+GPU(warp)
+WARP not valid for the chosen method, running CUPY
+Mesh resolution 8*8
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001000
+tdirich     0.000000
+tsolve      0.021000
+ttot        0.022001
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+GPU(warp)
+WARP not valid for the chosen method, running CUPY
+Mesh resolution 16*16
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001998
+tdirich     0.000000
+tsolve      0.047004
+ttot        0.049003
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+GPU(warp)
+WARP not valid for the chosen method, running CUPY
+Mesh resolution 32*32
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001001
+tdirich     0.000000
+tsolve      0.104853
+ttot        0.105854
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+GPU(warp)
+WARP not valid for the chosen method, running CUPY
+Mesh resolution 64*64
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002000
+tdirich     0.000000
+tsolve      0.225643
+ttot        0.227643
+
+
+ convert time : 0.001015
+
+
+ dirichl time : 0.000000
+
+GPU(warp)
+WARP not valid for the chosen method, running CUPY
+Mesh resolution 128*128
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.000985
+tdirich     0.001015
+tsolve      0.443103
+ttot        0.445104
+
+
+ convert time : 0.001000
+
+
+ dirichl time : 0.000000
+
+GPU(warp)
+WARP not valid for the chosen method, running CUPY
+Mesh resolution 256*256
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001011
+tdirich     0.001000
+tsolve      0.908392
+ttot        0.910404
+
+
+ convert time : 0.000998
+
+
+ dirichl time : 0.000000
+
+GPU(warp)
+WARP not valid for the chosen method, running CUPY
+Mesh resolution 512*512
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002981
+tdirich     0.000998
+tsolve      2.201361
+ttot        2.205340
+
+
+ convert time : 0.009006
+
+
+ dirichl time : 0.001998
+
+GPU(warp)
+WARP not valid for the chosen method, running CUPY
+Mesh resolution 1024*1024
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.004001
+tdirich     0.011003
+tsolve      4.500746
+ttot        4.515750
+
+
+ convert time : 0.032000
+
+
+ dirichl time : 0.009000
+
+GPU(warp)
+WARP not valid for the chosen method, running CUPY
+Mesh resolution 2048*2048
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.011504
+tdirich     0.041001
+tsolve      26.275743
+ttot        26.328248
+
+
+ convert time : 0.120514
+
+
+ dirichl time : 0.034524
+
+GPU(warp)
+WARP not valid for the chosen method, running CUPY
+
+
+MultiGrid+Stencil(GPU(cupy))
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 0, residual: 0.0
+
+Mesh resolution 1*1
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.011554
+tdirich     0.000000
+tsolve      0.042515
+ttot        0.054070
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 0, residual: 0.0
+
+Mesh resolution 2*2
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.005135
+tdirich     0.000000
+tsolve      0.065720
+ttot        0.070855
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 0, residual: 0.0
+
+Mesh resolution 4*4
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002006
+tdirich     0.000000
+tsolve      0.065520
+ttot        0.067526
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 1, residual: 0.013693775050342083
+
+Mesh resolution 8*8
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001999
+tdirich     0.000000
+tsolve      0.192504
+ttot        0.194504
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 1, residual: 0.026949066668748856
+
+Mesh resolution 16*16
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001999
+tdirich     0.000000
+tsolve      0.203717
+ttot        0.205716
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 1, residual: 0.04107479751110077
+
+Mesh resolution 32*32
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002006
+tdirich     0.000000
+tsolve      0.248000
+ttot        0.250006
+
+
+ convert time : 0.001000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 2, residual: 0.014074604958295822
+
+Mesh resolution 64*64
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002000
+tdirich     0.001000
+tsolve      0.432185
+ttot        0.435184
+
+
+ convert time : 0.000998
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 2, residual: 0.01988317258656025
+
+Mesh resolution 128*128
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002001
+tdirich     0.000998
+tsolve      0.511437
+ttot        0.514436
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 2, residual: 0.025009512901306152
+
+Mesh resolution 256*256
+process        time
+tsetup      0.001001
+tneuman     0.000000
+tassem      0.004004
+tdirich     0.000000
+tsolve      0.577174
+ttot        0.582180
+
+
+ convert time : 0.001999
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 2, residual: 0.029087785631418228
+
+Mesh resolution 512*512
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.005001
+tdirich     0.001999
+tsolve      0.692855
+ttot        0.699855
+
+
+ convert time : 0.009999
+
+
+ dirichl time : 0.003002
+
+
+Number of cycles: 2, residual: 0.0320311076939106
+
+Mesh resolution 1024*1024
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.014997
+tdirich     0.013001
+tsolve      0.799478
+ttot        0.827476
+
+
+ convert time : 0.033000
+
+
+ dirichl time : 0.010001
+
+
+Number of cycles: 2, residual: 0.03389717638492584
+
+Mesh resolution 2048*2048
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.054511
+tdirich     0.043001
+tsolve      0.963439
+ttot        1.060951
+
+
+ convert time : 0.129520
+
+
+ dirichl time : 0.037004
+
+
+Number of cycles: 2, residual: 0.03501337394118309
+
+Mesh resolution 4096*4096
+process        time
+tsetup      0.000999
+tneuman     0.000000
+tassem      0.202028
+tdirich     0.166525
+tsolve      1.800659
+ttot        2.170211
+
+
+ convert time : 1.170023
+
+
+ dirichl time : 0.176023
+
+
+Number of cycles: 2, residual: 0.035293299704790115
+
+Mesh resolution 8192*8192
+process        time
+tsetup      0.001000
+tneuman     0.000000
+tassem      9.510727
+tdirich     1.346046
+tsolve      28.697879
+ttot        39.555652
+
+[]
+PS C:\Users\mohit\Desktop\Prog_all\pyth__prog\IDC606\2dFEM_final_Mohit> 
+
+MultiGrid+Stencil(GPU(warp))
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 0, residual: 0.0
+
+Mesh resolution 1*1
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.004001
+tdirich     0.000000
+tsolve      0.002998
+ttot        0.006999
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 0, residual: 0.0
+
+Mesh resolution 2*2
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.000999
+tdirich     0.000000
+tsolve      0.006001
+ttot        0.007000
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 0, residual: 2.384185791015625e-07
+
+Mesh resolution 4*4
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001000
+tdirich     0.000000
+tsolve      0.004998
+ttot        0.005998
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 1, residual: 0.013694114051759243
+
+Mesh resolution 8*8
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002002
+tdirich     0.000000
+tsolve      0.007000
+ttot        0.009002
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 1, residual: 0.02694915048778057
+
+Mesh resolution 16*16
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002008
+tdirich     0.000000
+tsolve      0.006996
+ttot        0.009004
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 1, residual: 0.04107486084103584
+
+Mesh resolution 32*32
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001998
+tdirich     0.000000
+tsolve      0.010145
+ttot        0.012143
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 2, residual: 0.014074832201004028
+
+Mesh resolution 64*64
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.000995
+tdirich     0.000000
+tsolve      0.011002
+ttot        0.011997
+
+
+ convert time : 0.000000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 2, residual: 0.019884342327713966
+
+Mesh resolution 128*128
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.002683
+tdirich     0.000000
+tsolve      0.011004
+ttot        0.013687
+
+
+ convert time : 0.001000
+
+
+ dirichl time : 0.000000
+
+
+Number of cycles: 2, residual: 0.025011492893099785
+
+Mesh resolution 256*256
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.001000
+tdirich     0.001000
+tsolve      0.013999
+ttot        0.015998
+
+
+ convert time : 0.001005
+
+
+ dirichl time : 0.000999
+
+
+Number of cycles: 2, residual: 0.029096931219100952
+
+Mesh resolution 512*512
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.006690
+tdirich     0.002005
+tsolve      0.021413
+ttot        0.030107
+
+
+ convert time : 0.008001
+
+
+ dirichl time : 0.003000
+
+
+Number of cycles: 2, residual: 0.032077331095933914
+
+Mesh resolution 1024*1024
+process        time
+tsetup      0.001003
+tneuman     0.000000
+tassem      0.005003
+tdirich     0.011001
+tsolve      0.034511
+ttot        0.051518
+
+
+ convert time : 0.037008
+
+
+ dirichl time : 0.011008
+
+
+Number of cycles: 2, residual: 0.03404133766889572
+
+Mesh resolution 2048*2048
+process        time
+tsetup      0.001000
+tneuman     0.000000
+tassem      0.013505
+tdirich     0.048016
+tsolve      0.106026
+ttot        0.168547
+
+
+ convert time : 0.124678
+
+
+ dirichl time : 0.034515
+
+
+Number of cycles: 2, residual: 0.03485865890979767
+
+Mesh resolution 4096*4096
+process        time
+tsetup      0.000000
+tneuman     0.000000
+tassem      0.049845
+tdirich     0.159194
+tsolve      0.388936
+ttot        0.597974
+
+
+ convert time : 0.515269
+
+
+ dirichl time : 0.142518
+
+
+Number of cycles: 2, residual: 0.03457591310143471
+
+Mesh resolution 8192*8192
+process        time
+tsetup      0.001005
+tneuman     0.000000
+tassem      0.300906
+tdirich     0.657787
+tsolve      3.779018
+ttot        4.738716
+
+[]
+PS C:\Users\mohit\Desktop\Prog_all\pyth__prog\IDC606\2dFEM_final_Mohit> 
