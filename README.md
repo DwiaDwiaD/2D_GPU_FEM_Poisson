@@ -2,7 +2,7 @@
 
 **Python • CuPy • Warp • FEM • Multigrid • Matrix-Free**
 
-"An exploration of progressively optimized finite element solvers, from **assembled sparse methods** to **matrix-free stencil operators** and **geometric multigrid**, with CPU/GPU performance comparisons."
+*An exploration of progressively optimized finite element solvers, from **assembled sparse methods** to **matrix-free stencil operators** and **geometric multigrid**, with CPU/GPU performance comparisons.*
 
 ---
 
