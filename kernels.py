@@ -199,7 +199,7 @@ def restrict_fused_kernel(
 @wp.kernel
 def assemble_load_precomputed_kernel(
     F: wp.array(dtype=wp.float32),
-    partial_Fe: wp.array(dtype=wp.float32),
+    partial_Fe: wp.array(dtype=wp.float32, ndim=3),
     S_values: wp.array(dtype=wp.float32, ndim=4), # Shape: (m, m, 2, 2)
     m: int
 ):
@@ -215,10 +215,10 @@ def assemble_load_precomputed_kernel(
         for l in range(2):
             val = S_values[ex, ey, k, l]
             
-            fe0 += val * partial_Fe[0]
-            fe1 += val * partial_Fe[1]
-            fe2 += val * partial_Fe[2]
-            fe3 += val * partial_Fe[3]
+            fe0 += val * partial_Fe[k,l,0]
+            fe1 += val * partial_Fe[k,l,1]
+            fe2 += val * partial_Fe[k,l,2]
+            fe3 += val * partial_Fe[k,l,3]
 
     # Global Node Indices
     stride = m + 1

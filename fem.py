@@ -9,16 +9,16 @@ import time
 def compute_element_matrix(mesh, shape):
     
     Ke = np.zeros((4,4))
-    partial_Fe = np.zeros(4)
+    partial_Fe = np.zeros((2,2,4))
     detJ = (mesh.h/2)**2
 
     # Interior integration
-    for xi in shape.gp:
-        for eta in shape.gp:
+    for k, xi in enumerate(shape.gp):
+        for l, eta in enumerate(shape.gp):
             for a, (sx,sy) in enumerate(shape.signs):
                 Na = shape.N(sx,sy,xi,eta)
                 dNa = shape.dN(sx,sy,xi,eta)*(2/mesh.h)
-                partial_Fe[a] += Na*detJ
+                partial_Fe[k,l,a] = Na*detJ
                 for b,(tx,ty) in enumerate(shape.signs):
                     dNb = shape.dN(tx,ty,xi,eta)*(2/mesh.h)
                     Ke[a,b] += dNa @ dNb * detJ
@@ -64,12 +64,12 @@ def assemble_poisson(mesh, s, shape, Neumann=None):
             # Interior integration
             x0 = ex*h
             y0 = ey*h
-            for xi in gp:
-                for eta in gp:
+            for k, xi in enumerate(gp):
+                for l, eta in enumerate(gp):
                     x = x0 + (1+xi)*hby2
                     y = y0 + (1+eta)*hby2
                     
-                    Fe += s(x,y)*partial_Fe
+                    Fe += s(x,y)*partial_Fe[k,l]
 
             # Optional Neumann
             if Neumann is not None:
@@ -121,12 +121,12 @@ def assemble_load(mesh, s, shape, Neumann=None):
         # Interior integration
         x0 = ex*h
         y0 = ey*h
-        for xi in gp:
-            for eta in gp:
+        for k, xi in enumerate(gp):
+            for l, eta in enumerate(gp):
                 x = x0 + (1+xi)*hby2
                 y = y0 + (1+eta)*hby2
                 
-                Fe += s(x,y)*partial_Fe
+                Fe += s(x,y)*partial_Fe[k,l]
 
         # Optional Neumann
         if Neumann is not None:
@@ -152,8 +152,8 @@ def compute_Fe_all(mesh, s, shape, EX, EY):
 
     Fe = cp.zeros((m, m, 4))
 
-    for xi in shape.gp:
-        for eta in shape.gp:
+    for k, xi in enumerate(shape.gp):
+        for l, eta in enumerate(shape.gp):
             x = x0 + (1 + xi) * h2
             y = y0 + (1 + eta) * h2
 
@@ -161,7 +161,7 @@ def compute_Fe_all(mesh, s, shape, EX, EY):
             if cp.isscalar(val):
                 val = cp.full_like(x, val)  # MUST be vectorized
 
-            Fe += val[..., None] * partial_Fe
+            Fe += val[..., None] * partial_Fe[k,l]
 
     return Fe, Ke
 
@@ -185,14 +185,29 @@ def assemble_F_from_Fe(mesh, Fe, EX, EY):
 
 def apply_neumann(F, mesh, Neumann):
     m = mesh.m
-    h = mesh.h
 
     if Neumann is None:
         return
 
+    Fe = np.zeros(4)
+    boundary_F = np.zeros(mesh.n_nodes)
+
     for ex in range(m):
         for ey in range(m):
-            Neumann.neumann_poisson_2d(F, ex, ey)
+
+            Fe[:] = 0
+
+            nodes = [mesh.node(ex,ey),
+                    mesh.node(ex+1,ey),
+                    mesh.node(ex+1,ey+1),
+                    mesh.node(ex,ey+1)]
+
+            Neumann.neumann_poisson_2d(Fe, ex, ey)
+
+            for a,A in enumerate(nodes):
+                boundary_F[A] += Fe[a]
+
+    F += cp.asarray(boundary_F)
 
 def assemble_load_fast_cupy(mesh, s, shape, Neumann=None):
     m = mesh.m
@@ -261,10 +276,10 @@ def assemble_load_fast_warp(mesh, s, shape, Neumann=None):
 
 def assemble_load_fast(mesh, s, shape, backend, Neumann=None):
     if backend == "GPU(cupy)":
-        return assemble_load_fast_cupy(mesh, s, shape, Neumann=None)
+        return assemble_load_fast_cupy(mesh, s, shape, Neumann=Neumann)
     
     elif backend == "GPU(warp)":
-        return assemble_load_fast_warp(mesh, s, shape, Neumann=None)
+        return assemble_load_fast_warp(mesh, s, shape, Neumann=Neumann)
 
 def build_connectivity(mesh):
     m = mesh.m
@@ -344,4 +359,3 @@ def assemble_K_fast(mesh, shape, Ke):
     K = cpsp.coo_matrix((vals, (rows, cols)), shape=(n_nodes, n_nodes)).tocsr()
 
     return K.get()
-

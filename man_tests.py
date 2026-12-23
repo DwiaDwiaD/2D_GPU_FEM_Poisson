@@ -9,7 +9,15 @@ def manufactured_cases(m):
     """Return a list of test cases as dictionaries"""
     tol = 1e-12
     cases = []
-
+    # Case 0: Poisson mixed BC: u = x
+    cases.append({
+        "m": m,
+        "s": lambda x, y: np.zeros_like(x),
+        "gD": lambda x, y: np.zeros_like(x),
+        "gN": lambda x, y: 1.0 if np.isclose(x, 1.0) else 0.0,
+        "dirichlet_mask": lambda j, i, m: (i == 0),
+        "desc": "Poisson mixed BC: u = x"
+    })
     # Case 1: Laplace with sin(pi x)+sin(pi y)
     cases.append({
         "m": m,
@@ -23,7 +31,7 @@ def manufactured_cases(m):
         "desc": "Laplace sin(pi x)+sin(pi y)"
     })
 
-    # Case 2: Laplace with x^2 + y^2
+    # Case 2: Poisson with x^2 + y^2
     cases.append({
         "m": m,
         "s": lambda x, y: np.zeros_like(x) - 4,
@@ -532,8 +540,8 @@ def manufactured_cases(m):
 # --------------------------------------------------
 if __name__ == "__main__":
     
-    cases = manufactured_cases(512)
-    for case in cases:
+        case = manufactured_cases(512)[2]
+    # for case in cases:
         method = "MatrixFree"
         backend = "GPU(warp)"
         plot = True
